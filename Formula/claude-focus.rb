@@ -3,8 +3,8 @@ class ClaudeFocus < Formula
 
   desc "One priority queue over all your Claude Code sessions in herdr or iTerm2"
   homepage "https://github.com/nejko/claude-focus"
-  url "https://files.pythonhosted.org/packages/85/87/b5e0bdab66a7f430b369af67aca59b59414ac2ee94ac3874b1bbae38958c/claude_focus-0.2.7.tar.gz"
-  sha256 "cb59ebf8a023d8b8986222c8df3a36d198e90b22069cd2f8a684bfb911a8baed"
+  url "https://files.pythonhosted.org/packages/f8/14/d52fb012a18ce7166ad23d1df06dd72dff6533ad113a85a7fe1cfe46541c/claude_focus-0.2.8.tar.gz"
+  sha256 "01a381f94c1466f74ba7ce449e32d3a274823d096ac1831d7eec0cd1f6d9e50b"
   license "MIT"
 
   depends_on :macos
